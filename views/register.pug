@@ -1,0 +1,15 @@
+extends layout
+
+block content
+  h1 Register
+  if error
+    h2.text-danger= error
+  form(action="/register" method="post")
+    div.mb-3
+      label.form-label(for="username") Username
+      input.form-control#username(type="text" name="username" autocomplete="username" required)
+    div.mb-3
+      label.form-label(for="password") Password
+      input.form-control#password(type="password" name="password" autocomplete="new-password" required)
+    button.btn.btn-primary(type="submit") Register
+  a(href="/login") Already have an account? Log in
