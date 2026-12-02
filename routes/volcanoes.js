@@ -10,8 +10,8 @@ function secured(req, res, next) {
 }
 
 router.get('/', volcano.volcano_view_all_Page);
-router.get('/detail', volcano.volcano_view_one_Page);
-router.get('/create', volcano.volcano_create_Page);
+router.get('/create', secured, volcano.volcano_create_Page);
+router.get('/delete', secured, volcano.volcano_delete_Page);
 router.get('/update', secured, volcano.volcano_update_Page);
 router.get('/delete', volcano.volcano_delete_Page);
 

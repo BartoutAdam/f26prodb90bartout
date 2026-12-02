@@ -5,7 +5,10 @@ const volcanoSchema = new mongoose.Schema({
     type: String,
     minlength: [2, 'Volcano name must be at least 2 characters.']
   },
-  country: String,
+  country: {
+    type: String,
+    minlength: [2, 'Country must be at least 2 characters.']
+  },
   elevation: Number
 });
 
